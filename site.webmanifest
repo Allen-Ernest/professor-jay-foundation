@@ -1,0 +1,16 @@
+{
+  "name": "Professor Jay Foundation",
+  "short_name": "PJF",
+  "description": "Advancing Health, Edutainment, Education, and Empowerment across Tanzania since 2009.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#112420",
+  "theme_color": "#112420",
+  "icons": [
+    {
+      "src": "./images/web logo.webp",
+      "sizes": "any",
+      "type": "image/webp"
+    }
+  ]
+}

@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professor Jay Foundation — Health, Edutainment &amp; Empowerment</title>
+    <meta name="description" content="Founded in 2009 by Joseph Haule (Professor Jay), Professor Jay Foundation advances Health, Edutainment, Education, and Empowerment across Tanzania.">
+    <meta name="theme-color" content="#112420">
+    <link rel="canonical" href="https://www.professorjayfoundation.or.tz/">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Professor Jay Foundation — Health, Edutainment &amp; Empowerment">
+    <meta property="og:description" content="Restoring health, dignity, and opportunity across Tanzania through sustainable healthcare support, edutainment, education, and empowerment.">
+    <meta property="og:url" content="https://www.professorjayfoundation.or.tz/">
+    <meta property="og:image" content="./images/jay anakuzimia/img-4.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Professor Jay Foundation">
+    <meta name="twitter:description" content="Advancing Health, Edutainment, Education, and Empowerment across Tanzania since 2009.">
+    <meta name="twitter:image" content="./images/jay anakuzimia/img-4.jpeg">
+
+    <!-- Icons & PWA Manifest -->
+    <link rel="icon" type="image/webp" href="./images/web logo.webp">
+    <link rel="apple-touch-icon" href="./images/web logo.webp">
+    <link rel="manifest" href="./site.webmanifest">
+
+    <!-- Preload Critical Production Assets & LCP Hero Image -->
+    <link rel="preload" href="./dist/styles.min.css" as="style">
+    <link rel="preload" href="./images/jay anakuzimia/img-4.jpeg" as="image" fetchpriority="high">
+
+    <!-- Editorial Typography: Fraunces (display serif) + DM Sans (body) + Space Mono (metadata) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Compiled & Minified Production Tailwind CSS + Custom Design System -->
+    <link rel="stylesheet" href="./dist/styles.min.css">
+
+    <!-- Local Bundled Lucide Icons (deferred, zero CDN failure risk) -->
+    <script src="./dist/lucide.min.js" defer></script>
+</head>
+
+<body class="bg-canvas text-ink font-sans antialiased">
+
+    <!-- Branded Editorial Preloader -->
+    <div id="page-loader" role="status" aria-label="Loading Professor Jay Foundation">
+        <img src="./images/web logo.webp" alt="Professor Jay Foundation" class="h-14 w-auto object-contain">
+        <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
+        <span class="font-mono-meta text-[10px] tracking-[0.22em] text-canvas/60 uppercase">Dar es Salaam · Est. 2009</span>
+    </div>
+
+    <!-- Subtle Top Reading Progress Line -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Top Utility Bar (Deep Forest — Registration, Direct Contact & EN/SW Switch) -->
+    <div class="bg-forest text-canvas border-b border-[#f7f4ee]/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-10 flex items-center justify-between gap-4 text-[11px] font-mono-meta tracking-wide">
+            <div class="flex items-center gap-4 min-w-0">
+                <span class="truncate opacity-85" data-i18n="utility.reg">REG NO. 00NGO/00003234 · EST. 2009 · DAR ES SALAAM</span>
+            </div>
+            <div class="flex items-center gap-4 shrink-0">
+                <a href="tel:+255715130662" class="hidden md:inline-flex items-center gap-1.5 opacity-80 hover:opacity-100 hover:text-ochre transition">
+                    <i data-lucide="phone" class="w-3 h-3"></i>
+                    <span>+255 (0) 715 130 662</span>
+                </a>
+                <a href="mailto:info@professorjayfoundation.or.tz" class="hidden lg:inline-flex items-center gap-1.5 opacity-80 hover:opacity-100 hover:text-ochre transition">
+                    <i data-lucide="mail" class="w-3 h-3"></i>
+                    <span>info@professorjayfoundation.or.tz</span>
+                </a>
+                <!-- EN / SW Toggle -->
+                <div class="lang-toggle" role="group" aria-label="Language switcher">
+                    <button type="button" data-lang-btn="en" aria-pressed="true" class="px-2.5 py-0.5 rounded-full text-[10px] tracking-wider uppercase cursor-pointer">EN</button>
+                    <button type="button" data-lang-btn="sw" aria-pressed="false" class="px-2.5 py-0.5 rounded-full text-[10px] tracking-wider uppercase cursor-pointer">SW</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Editorial Header -->
+    <header id="site-header" class="sticky top-0 z-40 bg-paper/95 border-b border-rule transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between gap-4">
+            <!-- Brand Emblem (Dark Forest container preserves the white logo wordmark crisply) -->
+            <a href="#top" class="flex items-center gap-3 group shrink-0">
+                <div class="bg-forest rounded-md px-2.5 py-1.5 border border-forestSoft shadow-sm transition group-hover:border-ochre/60">
+                    <img src="./images/web logo.webp" alt="Professor Jay Foundation Logo" class="h-10 w-auto object-contain">
+                </div>
+                <div class="hidden sm:flex flex-col leading-tight">
+                    <span class="font-serif-display font-semibold text-base text-forest tracking-tight">Professor Jay</span>
+                    <span class="font-mono-meta text-[10px] tracking-[0.18em] uppercase text-muted">Foundation</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-7 text-[14px] font-medium text-ink/90" aria-label="Main navigation">
+                <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+                <a href="#focus" class="nav-link" data-i18n="nav.focus">Focus</a>
+                <a href="#programs" class="nav-link" data-i18n="nav.programs">Programs</a>
+                <a href="#people" class="nav-link" data-i18n="nav.people">Leadership</a>
+                <a href="#involved" class="nav-link" data-i18n="nav.involved">Get Involved</a>
+                <a href="#partners" class="nav-link" data-i18n="nav.partners">Partners</a>
+            </nav>
+
+            <!-- CTA + Mobile Trigger -->
+            <div class="flex items-center gap-3 shrink-0">
+                <a href="#join-us" class="inline-flex items-center gap-2 bg-forest hover:bg-tealBrand text-canvas text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-sm transition-colors border border-forest">
+                    <i data-lucide="heart-handshake" class="w-4 h-4 text-ochre"></i>
+                    <span data-i18n="nav.donate">Donate</span>
+                </a>
+                <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center w-10 h-10 border border-rule rounded-sm text-forest hover:bg-sand transition" data-i18n-aria="nav.menuOpen" aria-label="Open navigation menu">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-backdrop" class="fixed inset-0 z-50 bg-forest/60 backdrop-blur-[2px] opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden"></div>
+    <aside id="mobile-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-[84%] max-w-sm bg-paper border-l border-rule translate-x-full transition-transform duration-300 ease-out flex flex-col lg:hidden">
+        <div class="h-20 px-5 border-b border-rule flex items-center justify-between">
+            <div class="bg-forest rounded-md px-2.5 py-1">
+                <img src="./images/web logo.webp" alt="Professor Jay Foundation" class="h-9 w-auto object-contain">
+            </div>
+            <button id="mobile-menu-close" type="button" class="w-9 h-9 inline-flex items-center justify-center border border-rule rounded-sm text-forest hover:bg-sand" data-i18n-aria="nav.menuClose" aria-label="Close navigation menu">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+        <nav class="flex-1 overflow-y-auto px-5 py-6 flex flex-col gap-1">
+            <a href="#about" class="py-3 border-b border-rule font-serif-display text-2xl text-forest hover:text-ochre transition" data-i18n="nav.about">About</a>
+            <a href="#focus" class="py-3 border-b border-rule font-serif-display text-2xl text-forest hover:text-ochre transition" data-i18n="nav.focus">Focus</a>
+            <a href="#programs" class="py-3 border-b border-rule font-serif-display text-2xl text-forest hover:text-ochre transition" data-i18n="nav.programs">Programs</a>
+            <a href="#target-groups" class="py-3 border-b border-rule font-serif-display text-2xl text-forest hover:text-ochre transition" data-i18n="target.index">04 / Who We Serve</a>
+            <a href="#people" class="py-3 border-b border-rule font-serif-display text-2xl text-forest hover:text-ochre transition" data-i18n="nav.people">Leadership</a>
+            <a href="#involved" class="py-3 border-b border-rule font-serif-display text-2xl text-forest hover:text-ochre transition" data-i18n="nav.involved">Get Involved</a>
+            <a href="#partners" class="py-3 border-b border-rule font-serif-display text-2xl text-forest hover:text-ochre transition" data-i18n="nav.partners">Partners</a>
+        </nav>
+        <div class="p-5 border-t border-rule bg-canvas flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+                <span class="font-mono-meta text-[11px] uppercase tracking-wider text-muted">EN / KISWAHILI</span>
+                <div class="lang-toggle lang-toggle-light" role="group" aria-label="Mobile language switcher">
+                    <button type="button" data-lang-btn="en" aria-pressed="true" class="px-3 py-1 rounded-full text-[11px] tracking-wider uppercase cursor-pointer">EN</button>
+                    <button type="button" data-lang-btn="sw" aria-pressed="false" class="px-3 py-1 rounded-full text-[11px] tracking-wider uppercase cursor-pointer">SW</button>
+                </div>
+            </div>
+            <a href="#join-us" class="w-full inline-flex items-center justify-center gap-2 bg-ochre text-forest font-semibold py-3 rounded-sm hover:brightness-95 transition">
+                <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                <span data-i18n="nav.donate">Donate</span>
+            </a>
+        </div>
+    </aside>
+
+    <main id="top">
+        <!-- ===================== HERO: ASYMMETRIC EDITORIAL SPLIT ===================== -->
+        <section class="hero-editorial-grid text-canvas relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-12 lg:py-16 xl:py-20">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    <!-- Left Copy Column -->
+                    <div class="lg:col-span-6 flex flex-col justify-center">
+                        <div class="inline-flex items-center gap-2.5 font-mono-meta text-[11px] tracking-[0.18em] text-ochre uppercase mb-6">
+                            <span class="w-7 h-[1.5px] bg-ochre inline-block"></span>
+                            <span data-i18n="hero.eyebrow">TANZANIAN HUMANITARIAN FOUNDATION · SINCE 2009</span>
+                        </div>
+
+                        <h1 class="font-serif-display font-medium text-[2.55rem] sm:text-5xl xl:text-[4.15rem] leading-[1.06] tracking-tight text-canvas" data-i18n-html="hero.title">
+                            Restoring health, dignity &amp; <em>voice</em> across Tanzania.
+                        </h1>
+
+                        <p class="mt-6 text-base sm:text-lg text-canvas/80 leading-relaxed max-w-xl" data-i18n="hero.lead">
+                            Founded by Joseph Haule (Professor Jay), we combine sustainable healthcare support, community education, and the power of art to transform lives where privilege ends.
+                        </p>
+
+                        <div class="mt-8 flex flex-wrap items-center gap-4">
+                            <a href="#join-us" class="inline-flex items-center gap-2.5 bg-ochre hover:bg-[#e5912e] text-forest font-bold text-sm sm:text-[15px] px-6 py-3.5 rounded-sm transition-colors">
+                                <span data-i18n="hero.ctaPrimary">Support Kidney Patients</span>
+                                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                            </a>
+                            <a href="#programs" class="inline-flex items-center gap-2 text-canvas/90 hover:text-ochre font-medium text-sm sm:text-[15px] px-2 py-3 border-b border-canvas/30 hover:border-ochre transition-colors">
+                                <span data-i18n="hero.ctaSecondary">Explore Our Work</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+
+                        <!-- Ruled Editorial Impact Ledger -->
+                        <div class="mt-12 pt-8 border-t border-[#f7f4ee]/15 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-4">
+                            <div class="sm:border-r sm:border-[#f7f4ee]/15 sm:pr-4">
+                                <div class="font-serif-display text-3xl text-ochre tabular-nums" data-i18n="hero.stat1.value">2,000+</div>
+                                <div class="mt-1 font-mono-meta text-[10px] uppercase tracking-wider text-canvas/70" data-i18n="hero.stat1.label">Patients Reached</div>
+                            </div>
+                            <div class="sm:border-r sm:border-[#f7f4ee]/15 sm:pr-4">
+                                <div class="font-serif-display text-3xl text-canvas tabular-nums" data-i18n="hero.stat2.value">16+</div>
+                                <div class="mt-1 font-mono-meta text-[10px] uppercase tracking-wider text-canvas/70" data-i18n="hero.stat2.label">Years of Impact</div>
+                            </div>
+                            <div class="sm:border-r sm:border-[#f7f4ee]/15 sm:pr-4">
+                                <div class="font-serif-display text-3xl text-canvas tabular-nums" data-i18n="hero.stat3.value">6</div>
+                                <div class="mt-1 font-mono-meta text-[10px] uppercase tracking-wider text-canvas/70" data-i18n="hero.stat3.label">Partner Hospitals</div>
+                            </div>
+                            <div>
+                                <div class="font-serif-display text-3xl text-canvas tabular-nums" data-i18n="hero.stat4.value">21</div>
+                                <div class="mt-1 font-mono-meta text-[10px] uppercase tracking-wider text-canvas/70" data-i18n="hero.stat4.label">Our Partners</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Full-Bleed Editorial Photo Carousel Stage -->
+                    <div class="lg:col-span-6">
+                        <div class="relative">
+                            <!-- Subtle framed offset accent border -->
+                            <div class="hidden sm:block absolute -top-3 -right-3 w-24 h-24 border-t-2 border-r-2 border-ochre/60 pointer-events-none"></div>
+                            <div class="hidden sm:block absolute -bottom-3 -left-3 w-24 h-24 border-b-2 border-l-2 border-[#f7f4ee]/20 pointer-events-none"></div>
+
+                            <div id="hero-stage" class="relative aspect-[4/4.35] sm:aspect-[5/5.1] w-full overflow-hidden rounded-sm bg-[#0b1815] border border-[#f7f4ee]/15">
+                                <!-- Slides -->
+                                <div class="hero-slide is-active">
+                                    <img src="./images/jay anakuzimia/img-4.jpeg" alt="Professor Jay Foundation launch podium" class="w-full h-full object-cover object-top" fetchpriority="high" decoding="async">
+                                </div>
+                                <div class="hero-slide">
+                                    <img src="./images/humanitarian awards/img-10.jpeg" alt="Humanitarian Awards presentation" class="w-full h-full object-cover object-top" decoding="async">
+                                </div>
+                                <div class="hero-slide">
+                                    <img src="./images/jay anakuzimia/img-1.jpeg" alt="Keynote at Mlimani City fundraiser" class="w-full h-full object-cover object-top" decoding="async">
+                                </div>
+                                <div class="hero-slide">
+                                    <img src="./images/humanitarian awards/img-7.jpeg" alt="Honoring nurses and frontline workers" class="w-full h-full object-cover object-top" decoding="async">
+                                </div>
+                                <div class="hero-slide">
+                                    <img src="./images/indoor health awareness/img-1.jpeg" alt="Medical specialist at Indoor Health Awareness" class="w-full h-full object-cover object-top" decoding="async">
+                                </div>
+
+                                <!-- Bottom Editorial Gradient Scrim -->
+                                <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#0b1815] via-[#0b1815]/70 to-transparent z-10 pointer-events-none"></div>
+
+                                <!-- Top Slide Counter & Controls -->
+                                <div class="absolute top-4 inset-x-4 z-20 flex items-center justify-between">
+                                    <span id="hero-counter" class="font-mono-meta text-[11px] tracking-widest bg-forest/85 text-canvas px-2.5 py-1 border border-[#f7f4ee]/15 rounded-sm">01 / 05</span>
+                                    <button id="hero-pause-btn" type="button" aria-label="Pause slideshow" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-forest/85 hover:bg-ochre hover:text-forest text-canvas border border-[#f7f4ee]/15 transition cursor-pointer">
+                                        <i data-lucide="pause" data-icon-pause class="w-4 h-4"></i>
+                                        <i data-lucide="play" data-icon-play class="w-4 h-4 hidden"></i>
+                                    </button>
+                                </div>
+
+                                <!-- Bottom Caption + Arrows + Dots -->
+                                <div class="absolute inset-x-0 bottom-0 z-20 p-5 sm:p-6">
+                                    <div class="flex items-end justify-between gap-4">
+                                        <div class="min-w-0">
+                                            <p id="hero-caption-kicker" class="font-mono-meta text-[10px] tracking-[0.2em] text-ochre uppercase">JAY ANAKUZIMIA · LAUNCH</p>
+                                            <p id="hero-caption-text" class="mt-1.5 font-serif-display text-lg sm:text-xl leading-snug text-canvas">Mobilizing national solidarity for kidney patients across Tanzania.</p>
+                                        </div>
+                                        <div class="flex items-center gap-1.5 shrink-0">
+                                            <button id="hero-prev-btn" type="button" data-i18n-aria="hero.slide.prev" aria-label="Previous slide" class="w-9 h-9 inline-flex items-center justify-center rounded-sm border border-[#f7f4ee]/25 bg-forest/70 hover:bg-ochre hover:border-ochre hover:text-forest text-canvas transition cursor-pointer">
+                                                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                                            </button>
+                                            <button id="hero-next-btn" type="button" data-i18n-aria="hero.slide.next" aria-label="Next slide" class="w-9 h-9 inline-flex items-center justify-center rounded-sm border border-[#f7f4ee]/25 bg-forest/70 hover:bg-ochre hover:border-ochre hover:text-forest text-canvas transition cursor-pointer">
+                                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide Indicators + Progress Bar -->
+                                    <div class="mt-4 flex items-center gap-2">
+                                        <button type="button" data-hero-dot="0" aria-label="Slide 1" class="h-1.5 w-7 rounded-full bg-[#d9821e] transition-all cursor-pointer"></button>
+                                        <button type="button" data-hero-dot="1" aria-label="Slide 2" class="h-1.5 w-2 rounded-full bg-[#f7f4ee]/35 transition-all cursor-pointer"></button>
+                                        <button type="button" data-hero-dot="2" aria-label="Slide 3" class="h-1.5 w-2 rounded-full bg-[#f7f4ee]/35 transition-all cursor-pointer"></button>
+                                        <button type="button" data-hero-dot="3" aria-label="Slide 4" class="h-1.5 w-2 rounded-full bg-[#f7f4ee]/35 transition-all cursor-pointer"></button>
+                                        <button type="button" data-hero-dot="4" aria-label="Slide 5" class="h-1.5 w-2 rounded-full bg-[#f7f4ee]/35 transition-all cursor-pointer"></button>
+                                    </div>
+                                </div>
+
+                                <!-- Bottom Hairline Auto-Progress Timer -->
+                                <div class="absolute inset-x-0 bottom-0 h-[3px] bg-[#f7f4ee]/15 z-30">
+                                    <div id="hero-progress" class="hero-progress-fill h-full bg-ochre"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Editorial Pillar Marquee Ribbon -->
+        <div class="bg-sand border-y border-rule py-3.5 overflow-hidden" aria-hidden="true">
+            <div class="marquee-viewport">
+                <div class="marquee-track slow flex items-center gap-10 font-mono-meta text-xs tracking-[0.22em] text-forest uppercase">
+                    <span class="flex items-center gap-10">
+                        <span data-i18n="marquee.1">HEALTH EQUITY</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.2">EDUTAINMENT</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.3">EDUCATION</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.4">EMPOWERMENT</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.5">JAY ANAKUZIMIA</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.6">HUMANITARIAN AWARDS</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.7">INDOOR HEALTH AWARENESS</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.8">LISHE+</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                    </span>
+                    <span class="flex items-center gap-10">
+                        <span data-i18n="marquee.1">HEALTH EQUITY</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.2">EDUTAINMENT</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.3">EDUCATION</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.4">EMPOWERMENT</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.5">JAY ANAKUZIMIA</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.6">HUMANITARIAN AWARDS</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.7">INDOOR HEALTH AWARENESS</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                        <span data-i18n="marquee.8">LISHE+</span><i data-lucide="star" class="w-3.5 h-3.5 text-ochre fill-ochre"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===================== 01 / ABOUT US, VISION, MISSION & CORE VALUES ===================== -->
+        <section id="about" class="py-20 lg:py-28 bg-paper paper-grain border-b border-rule">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                    <!-- Left Editorial Heading -->
+                    <div class="lg:col-span-5 reveal">
+                        <p class="font-mono-meta text-xs tracking-[0.2em] text-tealBrand uppercase" data-i18n="about.index">01 / ABOUT US</p>
+                        <h2 class="mt-4 font-serif-display text-3xl sm:text-4xl lg:text-[2.9rem] leading-[1.12] text-forest" data-i18n-html="about.heading">
+                            Rooted in humanity. Built for <em>lasting</em> change.
+                        </h2>
+
+                        <!-- Founder Portrait Strip -->
+                        <div class="mt-8 pt-6 border-t border-rule grid grid-cols-3 gap-4 text-xs">
+                            <div>
+                                <div class="font-mono-meta text-[10px] tracking-widest text-muted uppercase" data-i18n="about.foundedLabel">ESTABLISHED</div>
+                                <div class="mt-1 font-semibold text-forest" data-i18n="about.foundedValue">24 June 2009</div>
+                            </div>
+                            <div>
+                                <div class="font-mono-meta text-[10px] tracking-widest text-muted uppercase" data-i18n="about.regLabel">REGISTRATION</div>
+                                <div class="mt-1 font-mono-meta font-bold text-forest text-[11px]">00NGO/00003234</div>
+                            </div>
+                            <div>
+                                <div class="font-mono-meta text-[10px] tracking-widest text-muted uppercase" data-i18n="about.founderLabel">FOUNDER</div>
+                                <div class="mt-1 font-semibold text-forest">Joseph Haule</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Narrative + Vision / Mission Ledger -->
+                    <div class="lg:col-span-7 reveal reveal-delay-1">
+                        <p class="text-lg sm:text-[1.22rem] leading-relaxed text-ink font-normal" data-i18n-html="about.p1">
+                            Professor Jay Foundation was founded on 24th June 2009 by Joseph Haule with registration number <strong>00NGO/00003234</strong>. Our main areas of focus are Health, Edutainment, Education, and Empowerment.
+                        </p>
+                        <p class="mt-5 text-base sm:text-[1.05rem] leading-relaxed text-muted" data-i18n="about.p2">
+                            We are deeply concerned with and focused on the health sector and edutainment. Understanding the importance of health to the nation and its people—and the wideness and crucial role of this sector for every human being—we intend to make healthcare sustainable and accessible to each and everyone at a humanitarian level of privilege.
+                        </p>
+
+                        <!-- Vision & Mission (sharp top-ruled editorial blocks, no boxy icon blobs) -->
+                        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-8">
+                            <div class="pt-6 border-t-2 border-forest">
+                                <div class="flex items-center gap-2 font-mono-meta text-[11px] tracking-[0.18em] text-ochre uppercase">
+                                    <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+                                    <span data-i18n="about.visionTitle">Our Vision</span>
+                                </div>
+                                <p class="mt-3 font-serif-display italic text-2xl leading-snug text-forest" data-i18n="about.visionText">
+                                    Creating a better society for each and everyone.
+                                </p>
+                            </div>
+                            <div class="pt-6 border-t-2 border-tealBrand">
+                                <div class="flex items-center gap-2 font-mono-meta text-[11px] tracking-[0.18em] text-tealBrand uppercase">
+                                    <i data-lucide="target" class="w-3.5 h-3.5"></i>
+                                    <span data-i18n="about.missionTitle">Our Mission</span>
+                                </div>
+                                <p class="mt-3 text-[15.5px] leading-relaxed text-ink" data-i18n="about.missionText">
+                                    Using various knowledge and skills in innovative ways to help society transform from developing to developed stages of living.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Core Values Numbered Horizontal Strip -->
+                <div class="mt-16 pt-12 border-t border-rule reveal">
+                    <div class="flex items-center justify-between mb-8">
+                        <p class="font-mono-meta text-xs tracking-[0.2em] text-muted uppercase" data-i18n="values.eyebrow">OUR CORE VALUES</p>
+                        <span class="font-mono-meta text-xs text-muted">01 — 05</span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 border-t border-l border-rule">
+                        <div class="p-6 border-r border-b border-rule hover:bg-canvas transition-colors group">
+                            <span class="font-mono-meta text-xs text-ochre">01</span>
+                            <h3 class="mt-4 font-serif-display text-xl text-forest group-hover:text-tealBrand transition-colors" data-i18n="values.v1.title">Collaboration</h3>
+                            <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="values.v1.desc">Working hand in hand with institutions, artists, doctors, and citizens.</p>
+                        </div>
+                        <div class="p-6 border-r border-b border-rule hover:bg-canvas transition-colors group">
+                            <span class="font-mono-meta text-xs text-ochre">02</span>
+                            <h3 class="mt-4 font-serif-display text-xl text-forest group-hover:text-tealBrand transition-colors" data-i18n="values.v2.title">Integrity</h3>
+                            <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="values.v2.desc">Guided by honesty, ethics, and trust in every shilling and decision.</p>
+                        </div>
+                        <div class="p-6 border-r border-b border-rule hover:bg-canvas transition-colors group">
+                            <span class="font-mono-meta text-xs text-ochre">03</span>
+                            <h3 class="mt-4 font-serif-display text-xl text-forest group-hover:text-tealBrand transition-colors" data-i18n="values.v3.title">Accountability</h3>
+                            <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="values.v3.desc">Transparent stewardship of community resources and partner support.</p>
+                        </div>
+                        <div class="p-6 border-r border-b border-rule hover:bg-canvas transition-colors group">
+                            <span class="font-mono-meta text-xs text-ochre">04</span>
+                            <h3 class="mt-4 font-serif-display text-xl text-forest group-hover:text-tealBrand transition-colors" data-i18n="values.v4.title">Humanity</h3>
+                            <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="values.v4.desc">Putting dignity, compassion, and human life above every barrier.</p>
+                        </div>
+                        <div class="p-6 border-r border-b border-rule hover:bg-canvas transition-colors group">
+                            <span class="font-mono-meta text-xs text-ochre">05</span>
+                            <h3 class="mt-4 font-serif-display text-xl text-forest group-hover:text-tealBrand transition-colors" data-i18n="values.v5.title">Research Driven</h3>
+                            <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="values.v5.desc">Grounding awareness, nutrition, and advocacy in medical evidence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 02 / FOCUS AREAS ===================== -->
+        <section id="focus" class="py-20 lg:py-28 bg-canvas border-b border-rule">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-12 reveal">
+                    <div>
+                        <p class="font-mono-meta text-xs tracking-[0.2em] text-tealBrand uppercase" data-i18n="focus.index">02 / AREAS OF FOCUS</p>
+                        <h2 class="mt-3 font-serif-display text-3xl sm:text-4xl lg:text-5xl leading-[1.1] text-forest max-w-2xl" data-i18n-html="focus.heading">
+                            Four pillars of action, one shared <em>purpose</em>.
+                        </h2>
+                    </div>
+                    <p class="text-muted text-base max-w-md" data-i18n="focus.sub">
+                        From covering life-saving dialysis bills to turning iconic Tanzanian music into public health education.
+                    </p>
+                </div>
+
+                <!-- Balanced 2x2 Ruled Editorial Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 border-t border-l border-rule bg-paper">
+                    <!-- 01 Health -->
+                    <article class="p-8 sm:p-10 lg:p-12 border-r border-b border-rule flex flex-col justify-between bg-paper reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-mono-meta text-[11px] tracking-[0.18em] text-clay uppercase"><span class="text-muted mr-2">01 /</span><span data-i18n="focus.f1.tag">CARE &amp; PREVENTION</span></span>
+                                <i data-lucide="activity" class="w-5 h-5 text-clay"></i>
+                            </div>
+                            <h3 class="font-serif-display text-3xl text-forest" data-i18n="focus.f1.title">HEALTH</h3>
+                            <p class="mt-4 text-[15.5px] leading-relaxed text-muted" data-i18n="focus.f1.desc">
+                                Impacting lives in the community through health initiatives—facilitating medical bill payments for groups facing difficulties affording healthcare, conducting awareness campaigns that emphasize prevention over cure, and helping shape health policies for the betterment of society.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-rule font-mono-meta text-[11px] uppercase tracking-wider text-tealBrand" data-i18n="focus.f1.meta">
+                            Financial Aid · Awareness · Policy
+                        </div>
+                    </article>
+
+                    <!-- 02 Edutainment -->
+                    <article class="p-8 sm:p-10 lg:p-12 border-r border-b border-rule flex flex-col justify-between bg-sand/55 reveal reveal-delay-1">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-mono-meta text-[11px] tracking-[0.18em] text-ochre uppercase"><span class="text-muted mr-2">02 /</span><span data-i18n="focus.f2.tag">ART FOR CHANGE</span></span>
+                                <i data-lucide="music" class="w-5 h-5 text-ochre"></i>
+                            </div>
+                            <h3 class="font-serif-display text-3xl text-forest" data-i18n="focus.f2.title">EDUTAINMENT</h3>
+                            <p class="mt-4 text-[15.5px] leading-relaxed text-ink/85" data-i18n-html="focus.f2.desc">
+                                Using music, film, drawings, animations, and other forms of entertainment as a powerful platform to educate and transform lives. Past works include <em>Calling</em> (Professor Jay ft. Alikiba) on child rights, <em>Starehe</em> (Ferooz ft. Professor Jay) on HIV/AIDS, and <em>Siku 462</em> on NCDs—alongside ongoing initiatives like Afya na Muziki, Afya na Filamu, and Sanaa na Afya.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-rule">
+                            <div class="font-mono-meta text-[10px] uppercase tracking-widest text-muted mb-2.5" data-i18n="focus.f2.highlights">Featured Works &amp; Campaigns</div>
+                            <div class="flex flex-wrap gap-1.5 font-mono-meta text-[10px]">
+                                <span class="px-2 py-1 bg-paper border border-rule text-forest">Calling</span>
+                                <span class="px-2 py-1 bg-paper border border-rule text-forest">Starehe</span>
+                                <span class="px-2 py-1 bg-paper border border-rule text-forest">Siku 462</span>
+                                <span class="px-2 py-1 bg-forest text-canvas">Afya na Muziki</span>
+                                <span class="px-2 py-1 bg-forest text-canvas">Afya na Filamu</span>
+                                <span class="px-2 py-1 bg-forest text-canvas">Sanaa na Afya</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 03 Education -->
+                    <article class="p-8 sm:p-10 lg:p-12 border-r border-b border-rule flex flex-col justify-between bg-paper md:bg-sand/55 reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-mono-meta text-[11px] tracking-[0.18em] text-tealBrand uppercase"><span class="text-muted mr-2">03 /</span><span data-i18n="focus.f3.tag">ACCESS &amp; OPPORTUNITY</span></span>
+                                <i data-lucide="book-open" class="w-5 h-5 text-tealBrand"></i>
+                            </div>
+                            <h3 class="font-serif-display text-3xl text-forest" data-i18n="focus.f3.title">EDUCATION</h3>
+                            <p class="mt-4 text-[15.5px] leading-relaxed text-muted" data-i18n="focus.f3.desc">
+                                Believing in proper education services for everyone, we conduct initiatives that promote better learning environments, provide educational materials to students and schools in need, initiate scholarships driven by community demand, and contribute to education policies that lift performance and impact.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-rule font-mono-meta text-[11px] uppercase tracking-wider text-tealBrand" data-i18n="focus.f3.meta">
+                            Materials · Scholarships · Policy
+                        </div>
+                    </article>
+
+                    <!-- 04 Empowerment -->
+                    <article class="p-8 sm:p-10 lg:p-12 border-r border-b border-rule flex flex-col justify-between bg-sand/55 md:bg-paper reveal reveal-delay-1">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-mono-meta text-[11px] tracking-[0.18em] text-ochre uppercase"><span class="text-muted mr-2">04 /</span><span data-i18n="focus.f4.tag">GROWTH &amp; SUSTAINABILITY</span></span>
+                                <i data-lucide="trending-up" class="w-5 h-5 text-ochre"></i>
+                            </div>
+                            <h3 class="font-serif-display text-3xl text-forest" data-i18n="focus.f4.title">EMPOWERMENT</h3>
+                            <p class="mt-4 text-[15.5px] leading-relaxed text-muted" data-i18n="focus.f4.desc">
+                                Creating a better community for everyone through initiating various programs which lead to empowering others—especially Youth, Women, Orphans, and other underserved groups. We believe creating opportunities for others to scale from one step to another is important for individual growth and national sustainability, empowering through job creation, capital empowerment, trainings, capacity building, and other initiatives.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-rule">
+                            <div class="font-mono-meta text-[10px] uppercase tracking-widest text-muted mb-2.5" data-i18n="focus.f4.highlights">Key Pathways</div>
+                            <div class="flex flex-wrap gap-1.5 font-mono-meta text-[10px]">
+                                <span class="px-2 py-1 bg-canvas border border-rule text-forest" data-i18n="focus.f4.p1">Job Creation</span>
+                                <span class="px-2 py-1 bg-canvas border border-rule text-forest" data-i18n="focus.f4.p2">Capital Empowerment</span>
+                                <span class="px-2 py-1 bg-forest text-canvas" data-i18n="focus.f4.p3">Trainings</span>
+                                <span class="px-2 py-1 bg-forest text-canvas" data-i18n="focus.f4.p4">Capacity Building</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Unified Pillars Statement Banner -->
+                <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4 px-6 py-4 bg-forest text-canvas rounded-sm reveal">
+                    <i data-lucide="sparkles" class="w-5 h-5 text-ochre shrink-0"></i>
+                    <p class="text-sm sm:text-[15px] text-canvas/90 leading-relaxed" data-i18n-html="focus.empowermentNote">
+                        Together, these four pillars turn <strong>compassion into sustainable opportunity</strong>—bridging urgent healthcare, cultural education, learning access, and economic independence across Tanzania.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 03 / FLAGSHIP PROGRAMS WITH CAROUSELS ===================== -->
+        <section id="programs" class="py-20 lg:py-28 bg-paper border-b border-rule">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-12 border-b border-rule reveal">
+                    <div>
+                        <p class="font-mono-meta text-xs tracking-[0.2em] text-tealBrand uppercase" data-i18n="programs.index">03 / FLAGSHIP PROGRAMS</p>
+                        <h2 class="mt-3 font-serif-display text-3xl sm:text-4xl lg:text-5xl leading-[1.1] text-forest" data-i18n-html="programs.heading">
+                            Stories from the <em>frontline</em> of care.
+                        </h2>
+                    </div>
+                    <p class="text-muted text-sm sm:text-base max-w-md flex items-center gap-2">
+                        <i data-lucide="maximize-2" class="w-4 h-4 text-ochre shrink-0"></i>
+                        <span data-i18n="programs.sub">Browse every program gallery below. Click any photograph to inspect it in full screen.</span>
+                    </p>
+                </div>
+
+                <!-- PROGRAM 1: JAY ANAKUZIMIA (6 Photos Carousel + Goal vs Reach Bar) -->
+                <article class="py-16 border-b border-rule grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center reveal">
+                    <div class="lg:col-span-5">
+                        <span class="font-mono-meta text-[11px] tracking-[0.18em] text-clay uppercase" data-i18n="prog1.badge">PROGRAM 01 · KIDNEY CARE FUNDRAISING</span>
+                        <h3 class="mt-3 font-serif-display text-3xl sm:text-4xl text-forest" data-i18n="prog1.title">JAY ANAKUZIMIA</h3>
+                        <p class="mt-4 text-[15.5px] leading-relaxed text-muted" data-i18n="prog1.desc">
+                            Conducted to support patients suffering from kidney problems through a dedicated fundraising launch at Mlimani City in December 2023. Initially targeting 500 patients, the need grew to more than 2,000 patients across Tanzania. We impacted lives by paying medical bills for patients receiving treatment at Muhimbili National Hospital, Bugando, Baraka Dialysis Center, Cardinal Rugambwa Dialysis Center, Ashifa, and KCMC.
+                        </p>
+
+                        <!-- Visual Fundraising Reach Bar -->
+                        <div class="mt-7 p-5 bg-canvas border border-rule rounded-sm space-y-4">
+                            <div>
+                                <div class="flex justify-between text-xs font-mono-meta mb-1.5">
+                                    <span class="text-muted" data-i18n="prog1.targetLabel">Initial Goal (Dec 2023)</span>
+                                    <span class="font-bold text-forest">500</span>
+                                </div>
+                                <div class="h-2 bg-sand overflow-hidden">
+                                    <div class="impact-bar-fill h-full bg-tealBrand/60" data-width="25%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs font-mono-meta mb-1.5">
+                                    <span class="text-forest font-bold" data-i18n="prog1.reachedLabel">Patients Identified Nationwide</span>
+                                    <span class="font-bold text-clay">2,000+</span>
+                                </div>
+                                <div class="h-2 bg-sand overflow-hidden">
+                                    <div class="impact-bar-fill h-full bg-clay" data-width="100%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Partner Hospitals Strip -->
+                        <div class="mt-6">
+                            <p class="font-mono-meta text-[10px] tracking-widest uppercase text-muted mb-2.5" data-i18n="prog1.hospitalsLabel">TREATING HOSPITALS &amp; CENTERS</p>
+                            <div class="flex flex-wrap gap-1.5 text-xs">
+                                <span class="px-2.5 py-1 bg-sand text-forest rounded-sm">Muhimbili (MNH)</span>
+                                <span class="px-2.5 py-1 bg-sand text-forest rounded-sm">Bugando</span>
+                                <span class="px-2.5 py-1 bg-sand text-forest rounded-sm">Baraka Dialysis</span>
+                                <span class="px-2.5 py-1 bg-sand text-forest rounded-sm">Cardinal Rugambwa</span>
+                                <span class="px-2.5 py-1 bg-sand text-forest rounded-sm">Ashifa</span>
+                                <span class="px-2.5 py-1 bg-sand text-forest rounded-sm">KCMC</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel 1 (6 images) -->
+                    <div class="lg:col-span-7" data-carousel="jay">
+                        <div class="relative rounded-sm overflow-hidden border border-rule bg-forest">
+                            <div class="program-carousel-viewport aspect-[4/3] sm:aspect-[16/11]">
+                                <div class="program-track h-full">
+                                    <button type="button" data-lightbox-gallery="jay" data-lightbox-index="0" class="w-full h-full shrink-0 cursor-zoom-in relative group"><img src="./images/jay anakuzimia/img-1.jpeg" alt="JAY ANAKUZIMIA 1" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="jay" data-lightbox-index="1" class="w-full h-full shrink-0 cursor-zoom-in relative group"><img src="./images/jay anakuzimia/img-2.jpeg" alt="JAY ANAKUZIMIA 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="jay" data-lightbox-index="2" class="w-full h-full shrink-0 cursor-zoom-in relative group"><img src="./images/jay anakuzimia/img-3.jpeg" alt="JAY ANAKUZIMIA 3" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="jay" data-lightbox-index="3" class="w-full h-full shrink-0 cursor-zoom-in relative group"><img src="./images/jay anakuzimia/img-4.jpeg" alt="JAY ANAKUZIMIA 4" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="jay" data-lightbox-index="4" class="w-full h-full shrink-0 cursor-zoom-in relative group"><img src="./images/jay anakuzimia/img-5.jpeg" alt="JAY ANAKUZIMIA 5" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="jay" data-lightbox-index="5" class="w-full h-full shrink-0 cursor-zoom-in relative group"><img src="./images/jay anakuzimia/img-6.jpeg" alt="JAY ANAKUZIMIA 6" class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                </div>
+                            </div>
+                            <div class="absolute top-3 left-3 font-mono-meta text-[11px] bg-forest/85 text-canvas px-2.5 py-1 rounded-sm" data-carousel-counter>01 / 06</div>
+                            <div class="absolute bottom-3 right-3 flex gap-1.5">
+                                <button type="button" data-carousel-prev aria-label="Previous image" class="w-10 h-10 bg-paper/95 hover:bg-ochre text-forest rounded-sm inline-flex items-center justify-center border border-rule transition cursor-pointer"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                                <button type="button" data-carousel-next aria-label="Next image" class="w-10 h-10 bg-paper/95 hover:bg-ochre text-forest rounded-sm inline-flex items-center justify-center border border-rule transition cursor-pointer"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                            </div>
+                        </div>
+                        <div class="thumb-strip mt-3 flex gap-2 overflow-x-auto pb-1">
+                            <button type="button" data-carousel-thumb="0" class="w-16 h-12 shrink-0 rounded-sm overflow-hidden transition opacity-100 ring-2 ring-tealBrand cursor-pointer"><img src="./images/jay anakuzimia/img-1.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="1" class="w-16 h-12 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/jay anakuzimia/img-2.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="2" class="w-16 h-12 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/jay anakuzimia/img-3.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="3" class="w-16 h-12 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/jay anakuzimia/img-4.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="4" class="w-16 h-12 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/jay anakuzimia/img-5.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="5" class="w-16 h-12 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/jay anakuzimia/img-6.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROGRAM 2: HUMANITARIAN AWARDS (Reversed Layout, 12 Photos Carousel) -->
+                <article class="py-16 border-b border-rule grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center reveal">
+                    <!-- Carousel 2 (12 images) -->
+                    <div class="lg:col-span-7 order-2 lg:order-1" data-carousel="awards">
+                        <div class="relative rounded-sm overflow-hidden border border-rule bg-forest">
+                            <div class="program-carousel-viewport aspect-[4/3] sm:aspect-[16/11]">
+                                <div class="program-track h-full">
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="0" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-1.jpeg" alt="Humanitarian Awards 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="1" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-2.jpeg" alt="Humanitarian Awards 2" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="2" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-3.jpeg" alt="Humanitarian Awards 3" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="3" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-4.jpeg" alt="Humanitarian Awards 4" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="4" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-5.jpeg" alt="Humanitarian Awards 5" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="5" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-6.jpeg" alt="Humanitarian Awards 6" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="6" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-7.jpeg" alt="Humanitarian Awards 7" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="7" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-8.jpeg" alt="Humanitarian Awards 8" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="8" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-9.jpeg" alt="Humanitarian Awards 9" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="9" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-10.jpeg" alt="Humanitarian Awards 10" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="10" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-11.jpeg" alt="Humanitarian Awards 11" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="awards" data-lightbox-index="11" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/humanitarian awards/img-12.jpeg" alt="Humanitarian Awards 12" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                </div>
+                            </div>
+                            <div class="absolute top-3 left-3 font-mono-meta text-[11px] bg-forest/85 text-canvas px-2.5 py-1 rounded-sm" data-carousel-counter>01 / 12</div>
+                            <div class="absolute bottom-3 right-3 flex gap-1.5">
+                                <button type="button" data-carousel-prev aria-label="Previous image" class="w-10 h-10 bg-paper/95 hover:bg-ochre text-forest rounded-sm inline-flex items-center justify-center border border-rule transition cursor-pointer"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                                <button type="button" data-carousel-next aria-label="Next image" class="w-10 h-10 bg-paper/95 hover:bg-ochre text-forest rounded-sm inline-flex items-center justify-center border border-rule transition cursor-pointer"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                            </div>
+                        </div>
+                        <div class="thumb-strip mt-3 flex gap-2 overflow-x-auto pb-1">
+                            <button type="button" data-carousel-thumb="0" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-100 ring-2 ring-tealBrand cursor-pointer"><img src="./images/humanitarian awards/img-1.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="1" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-2.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="2" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-3.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="3" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-4.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="4" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-5.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="5" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-6.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="6" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-7.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="7" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-8.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="8" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-9.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="9" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-10.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="10" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-11.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="11" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/humanitarian awards/img-12.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 order-1 lg:order-2">
+                        <span class="font-mono-meta text-[11px] tracking-[0.18em] text-ochre uppercase" data-i18n="prog2.badge">PROGRAM 02 · RECOGNIZING HEROES</span>
+                        <h3 class="mt-3 font-serif-display text-3xl sm:text-4xl text-forest" data-i18n="prog2.title">Humanitarian Awards</h3>
+                        <p class="mt-4 text-[15.5px] leading-relaxed text-muted" data-i18n="prog2.desc">
+                            Initiated by the CEO of the Foundation and launched on 14th February 2024 at the Ummy Mwalimu Conference Hall in Muhimbili National Hospital. The awards honor individuals and organizations in the health industry—doctors, nurses, pharmacists, practitioners, and partner institutions—creating extraordinary impact. Honorees include Muhimbili National Hospital, Young Africans SC, NMB, CRDB, Ministry of Water, Ministry of Health, Office of the Prime Minister, Simba SC, Gifted Hearts Foundation, and Baraka Dialysis Center.
+                        </p>
+                        <div class="mt-7 pt-5 border-t border-rule grid grid-cols-2 gap-4">
+                            <div>
+                                <div class="font-mono-meta text-[10px] tracking-widest text-muted uppercase" data-i18n="prog2.dateLabel">LAUNCHED</div>
+                                <div class="mt-1 font-serif-display text-xl text-forest" data-i18n="prog2.dateValue">14 Feb 2024</div>
+                            </div>
+                            <div class="w-full flex flex-col justify-center">
+                                <div class="font-mono-meta text-[10px] tracking-widest text-muted uppercase" data-i18n="prog2.venueLabel">VENUE</div>
+                                <div class="mt-1 font-serif-display text-xl text-forest" data-i18n="prog2.venueValue">Ummy Mwalimu Hall, MNH</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROGRAM 3: INDOOR HEALTH AWARENESS (12 Photos Carousel) -->
+                <article class="py-16 border-b border-rule grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center reveal">
+                    <div class="lg:col-span-5">
+                        <span class="font-mono-meta text-[11px] tracking-[0.18em] text-tealBrand uppercase" data-i18n="prog3.badge">PROGRAM 03 · PREVENTIVE EDUCATION</span>
+                        <h3 class="mt-3 font-serif-display text-3xl sm:text-4xl text-forest" data-i18n="prog3.title">Indoor Health Awareness</h3>
+                        <p class="mt-4 text-[15.5px] leading-relaxed text-muted" data-i18n="prog3.desc">
+                            Delivering vital health education to communities using qualified doctors focused on prevention as the key. Run in collaboration with Wasafi Media, these forums bring together citizens, organizations, and university students—featuring keynote lectures from Prof. Swai (Chair, NCD Alliance), Dr. Jonathan Mgumi, and Dr. Shoo from the Kidney Department at Muhimbili National Hospital, alongside powerful patient testimonies including Professor Jay himself.
+                        </p>
+                        <div class="mt-7 pt-5 border-t border-rule grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <div class="font-mono-meta text-[10px] tracking-widest text-muted uppercase" data-i18n="prog3.partnerLabel">MEDIA PARTNER</div>
+                                <div class="mt-1 font-serif-display text-xl text-forest" data-i18n="prog3.partnerValue">Wasafi Media</div>
+                            </div>
+                            <div>
+                                <div class="font-mono-meta text-[10px] tracking-widest text-muted uppercase" data-i18n="prog3.speakersLabel">KEY SPEAKERS</div>
+                                <div class="mt-1 font-semibold text-sm text-forest" data-i18n="prog3.speakersValue">Prof. Swai · Dr. Mgumi · Dr. Shoo</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel 3 (12 images) -->
+                    <div class="lg:col-span-7" data-carousel="indoor">
+                        <div class="relative rounded-sm overflow-hidden border border-rule bg-forest">
+                            <div class="program-carousel-viewport aspect-[4/3] sm:aspect-[16/11]">
+                                <div class="program-track h-full">
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="0" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-1.jpeg" alt="Indoor Health Awareness 1" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="1" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-2.jpeg" alt="Indoor Health Awareness 2" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="2" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-3.jpeg" alt="Indoor Health Awareness 3" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="3" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-4.jpeg" alt="Indoor Health Awareness 4" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="4" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-5.jpeg" alt="Indoor Health Awareness 5" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="5" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-6.jpeg" alt="Indoor Health Awareness 6" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="6" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-7.jpeg" alt="Indoor Health Awareness 7" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="7" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-8.jpeg" alt="Indoor Health Awareness 8" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="8" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-9.jpeg" alt="Indoor Health Awareness 9" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="9" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-10.jpeg" alt="Indoor Health Awareness 10" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="10" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-11.jpeg" alt="Indoor Health Awareness 11" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                    <button type="button" data-lightbox-gallery="indoor" data-lightbox-index="11" class="w-full h-full shrink-0 cursor-zoom-in group"><img src="./images/indoor health awareness/img-12.jpeg" alt="Indoor Health Awareness 12" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async"></button>
+                                </div>
+                            </div>
+                            <div class="absolute top-3 left-3 font-mono-meta text-[11px] bg-forest/85 text-canvas px-2.5 py-1 rounded-sm" data-carousel-counter>01 / 12</div>
+                            <div class="absolute bottom-3 right-3 flex gap-1.5">
+                                <button type="button" data-carousel-prev aria-label="Previous image" class="w-10 h-10 bg-paper/95 hover:bg-ochre text-forest rounded-sm inline-flex items-center justify-center border border-rule transition cursor-pointer"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                                <button type="button" data-carousel-next aria-label="Next image" class="w-10 h-10 bg-paper/95 hover:bg-ochre text-forest rounded-sm inline-flex items-center justify-center border border-rule transition cursor-pointer"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                            </div>
+                        </div>
+                        <div class="thumb-strip mt-3 flex gap-2 overflow-x-auto pb-1">
+                            <button type="button" data-carousel-thumb="0" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-100 ring-2 ring-tealBrand cursor-pointer"><img src="./images/indoor health awareness/img-1.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="1" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-2.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="2" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-3.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="3" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-4.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="4" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-5.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="5" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-6.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="6" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-7.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="7" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-8.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="8" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-9.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="9" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-10.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="10" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-11.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                            <button type="button" data-carousel-thumb="11" class="w-14 h-11 shrink-0 rounded-sm overflow-hidden transition opacity-55 hover:opacity-90 cursor-pointer"><img src="./images/indoor health awareness/img-12.jpeg" alt="" class="w-full h-full object-cover" loading="lazy" decoding="async"></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROGRAM 4: LISHE+ (Editorial Feature Callout) -->
+                <article class="mt-14 bg-tealBrand text-canvas rounded-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 reveal">
+                    <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14">
+                        <span class="font-mono-meta text-[11px] tracking-[0.2em] text-ochre uppercase" data-i18n="prog4.badge">PROGRAM 04 · HOME &amp; PHONE NUTRITION OUTREACH</span>
+                        <h3 class="mt-3 font-serif-display text-4xl sm:text-5xl text-canvas" data-i18n="prog4.title">LISHE+</h3>
+                        <p class="mt-5 text-base sm:text-[1.06rem] leading-relaxed text-canvas/85" data-i18n="prog4.desc">
+                            Born directly from findings of the JAY ANAKUZIMIA program, LISHE+ addresses the critical gap in nutrition awareness among patients living with Non-Communicable Diseases including kidney disease. Over five dedicated months, our volunteers visited patients in their homes and delivered direct nutrition education via phone outreach—working to reduce disease severity caused by limited access to dietary knowledge.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-5 bg-forest p-8 sm:p-12 flex flex-col justify-center gap-6 border-t lg:border-t-0 lg:border-l border-[#f7f4ee]/10">
+                        <div class="flex items-start gap-4 pb-5 border-b border-[#f7f4ee]/12">
+                            <i data-lucide="calendar-heart" class="w-5 h-5 text-ochre shrink-0 mt-1"></i>
+                            <div>
+                                <div class="font-serif-display text-2xl text-canvas" data-i18n="prog4.durValue">5 Months</div>
+                                <div class="font-mono-meta text-[11px] uppercase tracking-wider text-canvas/65" data-i18n="prog4.durLabel">Volunteer Outreach</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 pb-5 border-b border-[#f7f4ee]/12">
+                            <i data-lucide="home" class="w-5 h-5 text-ochre shrink-0 mt-1"></i>
+                            <div>
+                                <div class="font-serif-display text-2xl text-canvas" data-i18n="prog4.modeValue">Home Visits + Calls</div>
+                                <div class="font-mono-meta text-[11px] uppercase tracking-wider text-canvas/65" data-i18n="prog4.modeLabel">Support Model</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i data-lucide="apple" class="w-5 h-5 text-ochre shrink-0 mt-1"></i>
+                            <div>
+                                <div class="font-serif-display text-2xl text-canvas" data-i18n="prog4.focusValue">NCD &amp; Kidney Nutrition</div>
+                                <div class="font-mono-meta text-[11px] uppercase tracking-wider text-canvas/65" data-i18n="prog4.focusLabel">Core Focus</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===================== 04 / TARGET GROUPS (FILTERABLE LEDGER) ===================== -->
+        <section id="target-groups" class="py-20 lg:py-28 bg-canvas border-b border-rule">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal">
+                    <div>
+                        <p class="font-mono-meta text-xs tracking-[0.2em] text-tealBrand uppercase" data-i18n="target.index">04 / WHO WE SERVE</p>
+                        <h2 class="mt-3 font-serif-display text-3xl sm:text-4xl lg:text-5xl leading-[1.1] text-forest" data-i18n-html="target.heading">
+                            Communities at the <em>center</em> of our mission.
+                        </h2>
+                    </div>
+
+                    <!-- Category Filter Pills -->
+                    <div class="flex flex-wrap gap-2" role="group" aria-label="Filter target groups">
+                        <button type="button" data-tg-filter="all" aria-pressed="true" class="px-4 py-2 text-xs font-mono-meta uppercase tracking-wider border rounded-sm bg-[#112420] text-[#f7f4ee] border-[#112420] transition cursor-pointer" data-i18n="target.filterAll">All Groups (12)</button>
+                        <button type="button" data-tg-filter="health" aria-pressed="false" class="px-4 py-2 text-xs font-mono-meta uppercase tracking-wider border rounded-sm bg-transparent text-[#161c1a] border-[#dcd6ca] hover:border-forest transition cursor-pointer" data-i18n="target.filterHealth">Health &amp; Care</button>
+                        <button type="button" data-tg-filter="youth" aria-pressed="false" class="px-4 py-2 text-xs font-mono-meta uppercase tracking-wider border rounded-sm bg-transparent text-[#161c1a] border-[#dcd6ca] hover:border-forest transition cursor-pointer" data-i18n="target.filterYouth">Youth &amp; Family</button>
+                        <button type="button" data-tg-filter="inclusion" aria-pressed="false" class="px-4 py-2 text-xs font-mono-meta uppercase tracking-wider border rounded-sm bg-transparent text-[#161c1a] border-[#dcd6ca] hover:border-forest transition cursor-pointer" data-i18n="target.filterInclusion">Inclusion &amp; Protection</button>
+                    </div>
+                </div>
+
+                <!-- Hairline Ledger Grid (No bloated shadowed cards) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-rule bg-paper">
+                    <div data-tg-cat="youth" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">01</span><i data-lucide="baby" class="w-4 h-4 text-tealBrand"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.1.title">Children</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.1.desc">Need education, healthcare, protection, and proper care.</p>
+                    </div>
+                    <div data-tg-cat="youth" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">02</span><i data-lucide="graduation-cap" class="w-4 h-4 text-tealBrand"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.2.title">Youth</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.2.desc">Need employment opportunities, education, guidance, and skills development.</p>
+                    </div>
+                    <div data-tg-cat="youth" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">03</span><i data-lucide="users" class="w-4 h-4 text-tealBrand"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.3.title">Women</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.3.desc">Need empowerment, equal opportunities, healthcare, and protection against gender-based violence.</p>
+                    </div>
+                    <div data-tg-cat="health" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">04</span><i data-lucide="heart-pulse" class="w-4 h-4 text-clay"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.4.title">Older People (Elderly)</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.4.desc">Need healthcare, social support, and compassionate care.</p>
+                    </div>
+                    <div data-tg-cat="inclusion" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">05</span><i data-lucide="accessibility" class="w-4 h-4 text-forest"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.5.title">People with Disabilities</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.5.desc">Need accessibility, inclusion, education, and equal opportunities.</p>
+                    </div>
+                    <div data-tg-cat="health" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">06</span><i data-lucide="ribbon" class="w-4 h-4 text-clay"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.6.title">People Living with HIV/AIDS</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.6.desc">Need healthcare, counselling, and protection against stigma.</p>
+                    </div>
+                    <div data-tg-cat="youth" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">07</span><i data-lucide="shield-check" class="w-4 h-4 text-tealBrand"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.7.title">Orphans &amp; Vulnerable Children</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.7.desc">Need shelter, education, food, and parental or community care.</p>
+                    </div>
+                    <div data-tg-cat="inclusion" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">08</span><i data-lucide="hand-coins" class="w-4 h-4 text-forest"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.8.title">People Living in Poverty</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.8.desc">Need economic support, employment, food, and basic services.</p>
+                    </div>
+                    <div data-tg-cat="inclusion" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">09</span><i data-lucide="tent" class="w-4 h-4 text-forest"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.9.title">Refugees &amp; Displaced People</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.9.desc">Need shelter, food, and social protection.</p>
+                    </div>
+                    <div data-tg-cat="health" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">10</span><i data-lucide="stethoscope" class="w-4 h-4 text-clay"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.10.title">People with Chronic Illness</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.10.desc">Need continuous medical care and sustained support.</p>
+                    </div>
+                    <div data-tg-cat="inclusion" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">11</span><i data-lucide="home" class="w-4 h-4 text-forest"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.11.title">Street-Connected Children &amp; Adults</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.11.desc">Need rehabilitation, shelter, education, and social support.</p>
+                    </div>
+                    <div data-tg-cat="youth" class="p-6 border-r border-b border-rule hover:bg-sand/45 transition-colors">
+                        <div class="flex items-center justify-between"><span class="font-mono-meta text-[11px] text-ochre">12</span><i data-lucide="heart" class="w-4 h-4 text-tealBrand"></i></div>
+                        <h3 class="mt-4 font-serif-display text-xl text-forest" data-i18n="tg.12.title">Widows &amp; Widowers</h3>
+                        <p class="mt-2 text-sm text-muted leading-relaxed" data-i18n="tg.12.desc">Need emotional, social, and economic support.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 05 / LEADERSHIP (TABBED PORTRAITS) ===================== -->
+        <section id="people" class="py-20 lg:py-28 bg-paper border-b border-rule">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-rule reveal">
+                    <div>
+                        <p class="font-mono-meta text-xs tracking-[0.2em] text-tealBrand uppercase" data-i18n="people.index">05 / LEADERSHIP &amp; GOVERNANCE</p>
+                        <h2 class="mt-3 font-serif-display text-3xl sm:text-4xl lg:text-5xl leading-[1.1] text-forest" data-i18n-html="people.heading">
+                            The people stewarding the <em>mission</em>.
+                        </h2>
+                    </div>
+
+                    <!-- Underline Editorial Tabs -->
+                    <div class="flex items-center gap-6 sm:gap-8 overflow-x-auto pb-1" role="tablist" aria-label="Leadership sections">
+                        <button type="button" role="tab" aria-selected="true" data-people-tab="board" class="pb-3 border-b-2 border-[#d9821e] text-[#112420] font-semibold text-sm sm:text-base whitespace-nowrap transition cursor-pointer">
+                            <span data-i18n="people.tabBoard">Board Members</span> <span class="font-mono-meta text-xs opacity-60">(6)</span>
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" data-people-tab="advisory" class="pb-3 border-b-2 border-transparent text-[#525d59] hover:text-[#112420] font-semibold text-sm sm:text-base whitespace-nowrap transition cursor-pointer">
+                            <span data-i18n="people.tabAdvisory">Advisory Board</span> <span class="font-mono-meta text-xs opacity-60">(6)</span>
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" data-people-tab="team" class="pb-3 border-b-2 border-transparent text-[#525d59] hover:text-[#112420] font-semibold text-sm sm:text-base whitespace-nowrap transition cursor-pointer">
+                            <span data-i18n="people.tabTeam">Our Team</span> <span class="font-mono-meta text-xs opacity-60">(8)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Board Members Panel -->
+                <div data-people-panel="board" class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/joseph haule.jpg" alt="Joseph Haule (Professor Jay)" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule flex items-start justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif-display text-xl text-forest">Joseph Haule (Professor Jay)</h3>
+                                <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-tealBrand" data-i18n="role.chairperson">Board Chairperson</p>
+                            </div>
+                            <span class="font-mono-meta text-xs text-muted">01</span>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/florian.jpeg" alt="Florian Rutabingwa" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule flex items-start justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif-display text-xl text-forest">Florian Rutabingwa</h3>
+                                <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-tealBrand" data-i18n="role.secretary">Board Secretary</p>
+                            </div>
+                            <span class="font-mono-meta text-xs text-muted">02</span>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/oliver mwakila.jpeg" alt="Oliver Mwakila" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule flex items-start justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif-display text-xl text-forest">Oliver Mwakila</h3>
+                                <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-tealBrand" data-i18n="role.boardMember">Board Member</p>
+                            </div>
+                            <span class="font-mono-meta text-xs text-muted">03</span>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/imani_kajula.jpeg" alt="Imani Kajula" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule flex items-start justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif-display text-xl text-forest">Imani Kajula</h3>
+                                <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-tealBrand" data-i18n="role.boardMember">Board Member</p>
+                            </div>
+                            <span class="font-mono-meta text-xs text-muted">04</span>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/isack_maro.jpeg" alt="Dr. Isack Maro" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule flex items-start justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif-display text-xl text-forest">Dr. Isack Maro</h3>
+                                <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-tealBrand" data-i18n="role.boardMember">Board Member</p>
+                            </div>
+                            <span class="font-mono-meta text-xs text-muted">05</span>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/lisa_haule.jpg" alt="Lisa Haule" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule flex items-start justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif-display text-xl text-forest">Lisa Haule</h3>
+                                <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-tealBrand" data-i18n="role.boardMember">Board Member</p>
+                            </div>
+                            <span class="font-mono-meta text-xs text-muted">06</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advisory Board Panel -->
+                <div data-people-panel="advisory" class="hidden mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/advisory board members/davis_mwamunyange.jpg" alt="Gen. Davis Mwamunyange (RTD)" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-xl text-forest">Gen. Davis Mwamunyange (RTD)</h3>
+                            <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-ochre" data-i18n="role.advisoryMember">Advisory Board Member</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/advisory board members/anna_tibaijuka.jpg" alt="Prof. Anna Tibaijuka" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-xl text-forest">Prof. Anna Tibaijuka</h3>
+                            <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-ochre" data-i18n="role.advisoryMember">Advisory Board Member</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/advisory board members/hersi_said.jpg" alt="Eng. Hersi Said" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-xl text-forest">Eng. Hersi Said</h3>
+                            <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-ochre" data-i18n="role.advisoryMember">Advisory Board Member</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/advisory board members/fred_vunjabei.jpg" alt="Fred Ngajiro" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-xl text-forest">Fred Ngajiro</h3>
+                            <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-ochre" data-i18n="role.advisoryMember">Advisory Board Member</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/advisory board members/joseph_kusaga.jpg" alt="Joseph Kusaga" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-xl text-forest">Joseph Kusaga</h3>
+                            <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-ochre" data-i18n="role.advisoryMember">Advisory Board Member</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/advisory board members/grace_mgonjo.jpg" alt="Grace Mgonjo" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-xl text-forest">Grace Mgonjo</h3>
+                            <p class="mt-0.5 font-mono-meta text-[11px] uppercase tracking-wider text-ochre" data-i18n="role.advisoryMember">Advisory Board Member</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Panel -->
+                <div data-people-panel="team" class="hidden mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-10">
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/joseph haule.jpg" alt="Joseph Haule" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-lg text-forest">Joseph Haule</h3>
+                            <p class="mt-0.5 font-mono-meta text-[10px] uppercase tracking-wider text-tealBrand" data-i18n="role.chairman">Chairman</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/florian.jpeg" alt="Florian Rutabingwa" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-lg text-forest">Florian Rutabingwa</h3>
+                            <p class="mt-0.5 font-mono-meta text-[10px] uppercase tracking-wider text-tealBrand" data-i18n="role.ceo">Chief Executive Officer</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/oliver mwakila.jpeg" alt="Oliver Mwakila" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-lg text-forest">Oliver Mwakila</h3>
+                            <p class="mt-0.5 font-mono-meta text-[10px] uppercase tracking-wider text-tealBrand" data-i18n="role.strategy">Director of Strategy &amp; Programs</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/lisa_haule.jpg" alt="Lisa Haule" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-lg text-forest">Lisa Haule</h3>
+                            <p class="mt-0.5 font-mono-meta text-[10px] uppercase tracking-wider text-tealBrand" data-i18n="role.research">Director of Research &amp; Development</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm flex items-center justify-center p-10">
+                            <img src="./images/person.png" alt="Erasto Laizer" class="w-3/4 h-3/4 object-contain opacity-65" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-lg text-forest">Erasto Laizer</h3>
+                            <p class="mt-0.5 font-mono-meta text-[10px] uppercase tracking-wider text-tealBrand" data-i18n="role.technology">Director of Technology &AMP; Innovation</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/rodney.jpeg" alt="Rodney Bitamale" class="w-full h-full object-cover object-[50%_22%]" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-lg text-forest">Rodney Bitamale</h3>
+                            <p class="mt-0.5 font-mono-meta text-[10px] uppercase tracking-wider text-tealBrand" data-i18n="role.events">Events Coordinator</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/omary_mkunuge.jpeg" alt="Omary Mkunuge" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-lg text-forest">Omary Mkunuge</h3>
+                            <p class="mt-0.5 font-mono-meta text-[10px] uppercase tracking-wider text-tealBrand" data-i18n="role.wellness">Health &amp; Wellness Coordinator</p>
+                        </div>
+                    </div>
+                    <div class="portrait-card group">
+                        <div class="portrait-frame aspect-[4/4.4] overflow-hidden bg-sand border border-rule rounded-sm">
+                            <img src="./images/board members/allen_ernest.jpeg" alt="Allen Ernest" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-rule">
+                            <h3 class="font-serif-display text-lg text-forest">Allen Ernest</h3>
+                            <p class="mt-0.5 font-mono-meta text-[10px] uppercase tracking-wider text-tealBrand" data-i18n="role.products">Products &amp; ICT Manager</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 06 / JOIN US — DONATION & FUNDRAISING ===================== -->
+        <section id="join-us" class="py-20 lg:py-28 bg-forest text-canvas relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="max-w-2xl reveal">
+                    <p class="font-mono-meta text-xs tracking-[0.2em] text-ochre uppercase" data-i18n="donate.index">06 / JOIN OUR FUNDRAISING</p>
+                    <h2 class="mt-3 font-serif-display text-3xl sm:text-4xl lg:text-5xl leading-[1.1] text-canvas" data-i18n-html="donate.heading">
+                        Stand with kidney patients &amp; families <em>today</em>.
+                    </h2>
+                    <p class="mt-4 text-canvas/80 text-base sm:text-lg leading-relaxed" data-i18n="donate.sub">
+                        Every contribution goes directly toward supporting healthcare bills, nutrition outreach, and preventive community awareness. Tap any number to copy instantly.
+                    </p>
+                </div>
+
+                <!-- Official Contribution Vouchers -->
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 reveal reveal-delay-1">
+                    <!-- CRDB -->
+                    <div class="bg-paper text-ink rounded-sm p-6 sm:p-7 flex flex-col justify-between border-t-4 border-[#3aa635]">
+                        <div>
+                            <div class="flex items-center justify-between gap-4 pb-5 border-b border-rule">
+                                <img src="./images/companies/crdb.png" alt="CRDB Bank" class="h-10 w-auto object-contain" loading="lazy" decoding="async">
+                                <span class="font-mono-meta text-[10px] tracking-widest uppercase text-muted" data-i18n="donate.crdbTag">BANK TRANSFER</span>
+                            </div>
+                            <div class="mt-5">
+                                <div class="font-mono-meta text-[10px] uppercase tracking-widest text-muted" data-i18n="donate.accountLabel">ACCOUNT NUMBER</div>
+                                <div class="mt-1 font-mono-meta font-bold text-2xl sm:text-[1.6rem] text-forest tracking-wide tabular-nums">015C782308500</div>
+                            </div>
+                            <div class="mt-4">
+                                <div class="font-mono-meta text-[10px] uppercase tracking-widest text-muted" data-i18n="donate.nameLabel">ACCOUNT NAME</div>
+                                <div class="mt-0.5 font-semibold text-sm text-ink">PROFESSOR JAY FOUNDATION</div>
+                            </div>
+                        </div>
+                        <button type="button" data-copy="015C782308500" class="mt-6 w-full inline-flex items-center justify-center gap-2 py-3 px-4 bg-forest hover:bg-tealBrand text-canvas text-xs font-mono-meta uppercase tracking-wider rounded-sm transition cursor-pointer">
+                            <i data-lucide="copy" class="w-3.5 h-3.5 text-ochre"></i>
+                            <span data-i18n="donate.copyBtn">Copy Number</span>
+                        </button>
+                    </div>
+
+                    <!-- Vodacom M-Pesa -->
+                    <div class="bg-paper text-ink rounded-sm p-6 sm:p-7 flex flex-col justify-between border-t-4 border-[#e60000]">
+                        <div>
+                            <div class="flex items-center justify-between gap-4 pb-5 border-b border-rule">
+                                <img src="./images/join/vodacom.png" alt="Vodacom M-Pesa" class="h-10 w-auto object-contain" loading="lazy" decoding="async">
+                                <span class="font-mono-meta text-[10px] tracking-widest uppercase text-muted" data-i18n="donate.vodacomTag">M-PESA · LIPA KWA SIMU</span>
+                            </div>
+                            <div class="mt-5">
+                                <div class="font-mono-meta text-[10px] uppercase tracking-widest text-muted" data-i18n="donate.paymentLabel">LIPA NAMBA</div>
+                                <div class="mt-1 font-mono-meta font-bold text-3xl text-forest tracking-widest tabular-nums">5111391</div>
+                            </div>
+                            <div class="mt-4">
+                                <div class="font-mono-meta text-[10px] uppercase tracking-widest text-muted" data-i18n="donate.nameLabel">ACCOUNT NAME</div>
+                                <div class="mt-0.5 font-semibold text-sm text-ink">PROFESSOR JAY FOUNDATION</div>
+                            </div>
+                        </div>
+                        <button type="button" data-copy="5111391" class="mt-6 w-full inline-flex items-center justify-center gap-2 py-3 px-4 bg-forest hover:bg-tealBrand text-canvas text-xs font-mono-meta uppercase tracking-wider rounded-sm transition cursor-pointer">
+                            <i data-lucide="copy" class="w-3.5 h-3.5 text-ochre"></i>
+                            <span data-i18n="donate.copyBtn">Copy Number</span>
+                        </button>
+                    </div>
+
+                    <!-- Yas / Mixx by Yas -->
+                    <div class="bg-paper text-ink rounded-sm p-6 sm:p-7 flex flex-col justify-between border-t-4 border-[#003b8e]">
+                        <div>
+                            <div class="flex items-center justify-between gap-4 pb-5 border-b border-rule">
+                                <img src="./images/join/yas.svg" alt="Yas" class="h-9 w-auto object-contain" loading="lazy" decoding="async">
+                                <span class="font-mono-meta text-[10px] tracking-widest uppercase text-muted" data-i18n="donate.yasTag">MIXX BY YAS · LIPA NAMBA</span>
+                            </div>
+                            <div class="mt-5">
+                                <div class="font-mono-meta text-[10px] uppercase tracking-widest text-muted" data-i18n="donate.paymentLabel">LIPA NAMBA</div>
+                                <div class="mt-1 font-mono-meta font-bold text-3xl text-forest tracking-widest tabular-nums">9842464</div>
+                            </div>
+                            <div class="mt-4">
+                                <div class="font-mono-meta text-[10px] uppercase tracking-widest text-muted" data-i18n="donate.nameLabel">ACCOUNT NAME</div>
+                                <div class="mt-0.5 font-semibold text-sm text-ink">PROFESSOR JAY FOUNDATION</div>
+                            </div>
+                        </div>
+                        <button type="button" data-copy="9842464" class="mt-6 w-full inline-flex items-center justify-center gap-2 py-3 px-4 bg-forest hover:bg-tealBrand text-canvas text-xs font-mono-meta uppercase tracking-wider rounded-sm transition cursor-pointer">
+                            <i data-lucide="copy" class="w-3.5 h-3.5 text-ochre"></i>
+                            <span data-i18n="donate.copyBtn">Copy Number</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Scannable Payment Cards & QR Posters -->
+                <div class="mt-14 pt-12 border-t border-[#f7f4ee]/15 reveal">
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+                        <div>
+                            <h3 class="font-serif-display text-2xl text-canvas" data-i18n="donate.postersTitle">Official Payment Cards &amp; QR Codes</h3>
+                            <p class="mt-1 text-sm text-canvas/65" data-i18n="donate.postersSub">Click any card to enlarge or scan directly from your phone.</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                        <button type="button" data-lightbox-gallery="posters" data-lightbox-index="0" class="group relative aspect-square overflow-hidden rounded-sm border border-[#f7f4ee]/15 bg-[#0b1815] cursor-zoom-in">
+                            <img src="./images/join/changia.jpeg" alt="Changia Matibabu ya Wagonjwa wa Figo" class="w-full h-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+                            <span class="absolute bottom-2 right-2 w-8 h-8 rounded-sm bg-forest/85 text-ochre inline-flex items-center justify-center opacity-0 group-hover:opacity-100 transition"><i data-lucide="zoom-in" class="w-4 h-4"></i></span>
+                        </button>
+                        <button type="button" data-lightbox-gallery="posters" data-lightbox-index="1" class="group relative aspect-square overflow-hidden rounded-sm border border-[#f7f4ee]/15 bg-white cursor-zoom-in">
+                            <img src="./images/join/crdb.jpeg" alt="CRDB Donation Card" class="w-full h-full object-contain p-2 transition duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+                            <span class="absolute bottom-2 right-2 w-8 h-8 rounded-sm bg-forest/85 text-ochre inline-flex items-center justify-center opacity-0 group-hover:opacity-100 transition"><i data-lucide="zoom-in" class="w-4 h-4"></i></span>
+                        </button>
+                        <button type="button" data-lightbox-gallery="posters" data-lightbox-index="2" class="group relative aspect-square overflow-hidden rounded-sm border border-[#f7f4ee]/15 bg-white cursor-zoom-in">
+                            <img src="./images/join/vodacom.jpeg" alt="Vodacom M-Pesa Lipa Namba Card" class="w-full h-full object-contain p-1 transition duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+                            <span class="absolute bottom-2 right-2 w-8 h-8 rounded-sm bg-forest/85 text-ochre inline-flex items-center justify-center opacity-0 group-hover:opacity-100 transition"><i data-lucide="zoom-in" class="w-4 h-4"></i></span>
+                        </button>
+                        <button type="button" data-lightbox-gallery="posters" data-lightbox-index="3" class="group relative aspect-square overflow-hidden rounded-sm border border-[#f7f4ee]/15 bg-white cursor-zoom-in">
+                            <img src="./images/join/yas.jpeg" alt="Yas Lipa Namba QR Card" class="w-full h-full object-contain p-1 transition duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+                            <span class="absolute bottom-2 right-2 w-8 h-8 rounded-sm bg-forest/85 text-ochre inline-flex items-center justify-center opacity-0 group-hover:opacity-100 transition"><i data-lucide="zoom-in" class="w-4 h-4"></i></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 07 / GET INVOLVED (2×2 RULED PATHWAYS) ===================== -->
+        <section id="involved" class="py-20 lg:py-28 bg-paper border-b border-rule">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="max-w-2xl mb-14 reveal">
+                    <p class="font-mono-meta text-xs tracking-[0.2em] text-tealBrand uppercase" data-i18n="involved.index">07 / GET INVOLVED</p>
+                    <h2 class="mt-3 font-serif-display text-3xl sm:text-4xl lg:text-5xl leading-[1.1] text-forest" data-i18n-html="involved.heading">
+                        Four ways to build a <em>stronger</em> society together.
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 border-t border-l border-rule">
+                    <!-- Internship -->
+                    <div id="internship" class="p-8 sm:p-10 border-r border-b border-rule hover:bg-canvas transition-colors flex flex-col justify-between group reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-mono-meta text-xs text-ochre">01</span>
+                                <i data-lucide="briefcase" class="w-5 h-5 text-tealBrand"></i>
+                            </div>
+                            <h3 class="font-serif-display text-2xl sm:text-3xl text-forest" data-i18n="involved.in1.title">Internship</h3>
+                            <p class="mt-3 text-[15.5px] leading-relaxed text-muted" data-i18n="involved.in1.desc">
+                                Human resources are the major workforce behind every activity we deliver each day. Guided by teamwork and results-driven core values, we welcome aspiring changemakers to apply for internship opportunities and grow as part of our succession.
+                            </p>
+                        </div>
+                        <button type="button" data-open-inquiry="Internship" class="mt-8 inline-flex items-center gap-2 font-mono-meta text-xs uppercase tracking-wider text-forest group-hover:text-ochre transition cursor-pointer self-start">
+                            <span data-i18n="involved.in1.cta">Apply for Internship</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+
+                    <!-- Consultation -->
+                    <div id="consultation" class="p-8 sm:p-10 border-r border-b border-rule hover:bg-canvas transition-colors flex flex-col justify-between group reveal reveal-delay-1">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-mono-meta text-xs text-ochre">02</span>
+                                <i data-lucide="message-square-text" class="w-5 h-5 text-tealBrand"></i>
+                            </div>
+                            <h3 class="font-serif-display text-2xl sm:text-3xl text-forest" data-i18n="involved.in2.title">Consultation</h3>
+                            <p class="mt-3 text-[15.5px] leading-relaxed text-muted" data-i18n="involved.in2.desc">
+                                In today’s corporate world, diverse minds come together to build something strong and everlasting. We welcome individuals, institutions, organizations, companies, and societies to consult us on strategic partnerships and initiatives.
+                            </p>
+                        </div>
+                        <button type="button" data-open-inquiry="Consultation" class="mt-8 inline-flex items-center gap-2 font-mono-meta text-xs uppercase tracking-wider text-forest group-hover:text-ochre transition cursor-pointer self-start">
+                            <span data-i18n="involved.in2.cta">Request Consultation</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+
+                    <!-- Volunteer -->
+                    <div id="volunteer" class="p-8 sm:p-10 border-r border-b border-rule hover:bg-canvas transition-colors flex flex-col justify-between group reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-mono-meta text-xs text-ochre">03</span>
+                                <i data-lucide="helping-hand" class="w-5 h-5 text-tealBrand"></i>
+                            </div>
+                            <h3 class="font-serif-display text-2xl sm:text-3xl text-forest" data-i18n="involved.in3.title">Volunteer</h3>
+                            <p class="mt-3 text-[15.5px] leading-relaxed text-muted" data-i18n="involved.in3.desc">
+                                Our foundation thrives on community solidarity. We welcome dedicated volunteers from all walks of life to participate in projects, health awareness outreach, nutrition home visits, and foundation programs aligned with our mission.
+                            </p>
+                        </div>
+                        <button type="button" data-open-inquiry="Volunteer" class="mt-8 inline-flex items-center gap-2 font-mono-meta text-xs uppercase tracking-wider text-forest group-hover:text-ochre transition cursor-pointer self-start">
+                            <span data-i18n="involved.in3.cta">Become a Volunteer</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+
+                    <!-- Collaboration -->
+                    <div id="collaboration" class="p-8 sm:p-10 border-r border-b border-rule hover:bg-canvas transition-colors flex flex-col justify-between group reveal reveal-delay-1">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-mono-meta text-xs text-ochre">04</span>
+                                <i data-lucide="handshake" class="w-5 h-5 text-tealBrand"></i>
+                            </div>
+                            <h3 class="font-serif-display text-2xl sm:text-3xl text-forest" data-i18n="involved.in4.title">Collaboration</h3>
+                            <p class="mt-3 text-[15.5px] leading-relaxed text-muted" data-i18n="involved.in4.desc">
+                                We invite individuals, organizations, and corporate partners to collaborate with us under our objectives and strategic plan. Guided by proper ethics and shared values, together we can create, inspire, and leave lasting impact.
+                            </p>
+                        </div>
+                        <button type="button" data-open-inquiry="Collaboration" class="mt-8 inline-flex items-center gap-2 font-mono-meta text-xs uppercase tracking-wider text-forest group-hover:text-ochre transition cursor-pointer self-start">
+                            <span data-i18n="involved.in4.cta">Propose Collaboration</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 08 / PARTNERS (MARQUEE + FULL DIRECTORY TOGGLE) ===================== -->
+        <section id="partners" class="py-20 lg:py-28 bg-canvas">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12 reveal">
+                    <div>
+                        <p class="font-mono-meta text-xs tracking-[0.2em] text-tealBrand uppercase" data-i18n="partners.index">08 / OUR PARTNERS</p>
+                        <h2 class="mt-3 font-serif-display text-3xl sm:text-4xl lg:text-5xl leading-[1.1] text-forest" data-i18n-html="partners.heading">
+                            Trusted institutions standing <em>with</em> us.
+                        </h2>
+                    </div>
+                    <button id="partners-toggle-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 border border-forest text-forest hover:bg-forest hover:text-canvas font-mono-meta text-xs uppercase tracking-wider rounded-sm transition cursor-pointer shrink-0 self-start sm:self-auto">
+                        <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
+                        <span data-partners-label data-i18n="partners.toggleAll">View All 21 Partners</span>
+                    </button>
+                </div>
+
+                <!-- Dual-Row Auto-Scrolling Marquee -->
+                <div id="partners-marquee-wrap" class="space-y-5">
+                    <div class="marquee-viewport">
+                        <div class="marquee-track flex items-center gap-4">
+                            <!-- Set A (Row 1: 11 partners) -->
+                            <div class="flex items-center gap-4">
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/coat_of_arms.png" alt="Government of Tanzania" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/health.png" alt="Ministry of Health" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/water.png" alt="Ministry of Water" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/crdb.png" alt="CRDB Bank" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <!-- Dark navy tile for white NMB logo -->
+                                <div class="h-24 w-48 bg-[#0a3d62] border border-[#0a3d62] rounded-sm flex items-center justify-center p-4"><img src="./images/companies/nmb-white-logo.png" alt="NMB Bank" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/TPA Logo_bg_white.png" alt="Tanzania Ports Authority" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/coca-cola.png" alt="Coca-Cola" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/muhimbili hospital.jpg" alt="Muhimbili National Hospital" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/jmkf_logo.png" alt="Jakaya Mrisho Kikwete Foundation" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/parliament.png" alt="Parliament of Tanzania" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/tanapa_logo.webp" alt="TANAPA" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                            </div>
+                            <!-- Duplicate for seamless loop -->
+                            <div class="flex items-center gap-4" aria-hidden="true">
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/coat_of_arms.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/health.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/water.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/crdb.png" alt="" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-[#0a3d62] border border-[#0a3d62] rounded-sm flex items-center justify-center p-4"><img src="./images/companies/nmb-white-logo.png" alt="" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/TPA Logo_bg_white.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/coca-cola.png" alt="" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/muhimbili hospital.jpg" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/jmkf_logo.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/parliament.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/tanapa_logo.webp" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="marquee-viewport">
+                        <div class="marquee-track reverse flex items-center gap-4">
+                            <!-- Set B (Row 2: 10 partners) -->
+                            <div class="flex items-center gap-4">
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/Young_Africans_SC_(logo).png" alt="Young Africans Sports Club" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/Simba_Sports_Club.png" alt="Simba Sports Club" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/SGA_security.png" alt="SGA Security" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/police_tanzania.png" alt="Police Tanzania" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/ipp.png" alt="IPP Media" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/moi_logo.png" alt="Muhimbili Orthopaedic Institute" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/baraka_dialysis.jpg" alt="Baraka Dialysis Center" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/clouds_media.webp" alt="Clouds Media Group" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/gifted_hearts_foundation.webp" alt="Gifted Hearts Foundation" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/wasafi_media.webp" alt="Wasafi Media" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                            </div>
+                            <!-- Duplicate -->
+                            <div class="flex items-center gap-4" aria-hidden="true">
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/Young_Africans_SC_(logo).png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/Simba_Sports_Club.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/SGA_security.png" alt="" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/police_tanzania.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/ipp.png" alt="" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/moi_logo.png" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/baraka_dialysis.jpg" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/clouds_media.webp" alt="" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/gifted_hearts_foundation.webp" alt="" class="max-h-14 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                                <div class="h-24 w-48 bg-paper border border-rule rounded-sm flex items-center justify-center p-4"><img src="./images/companies/wasafi_media.webp" alt="" class="max-h-12 max-w-full object-contain" loading="lazy" decoding="async"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Full 21-Partner Directory Grid (toggled) -->
+                <div id="partners-grid-wrap" class="hidden grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 border-t border-l border-rule bg-paper animate-soft-swap">
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/coat_of_arms.png" alt="Government of Tanzania" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Government of Tanzania</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/health.png" alt="Ministry of Health" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Ministry of Health</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/water.png" alt="Ministry of Water" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Ministry of Water</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/crdb.png" alt="CRDB" class="h-12 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">CRDB</span></div>
+                    <div class="p-5 border-r border-b border-rule bg-[#0a3d62] flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/nmb-white-logo.png" alt="NMB" class="h-12 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-white">NMB</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/TPA Logo_bg_white.png" alt="Tanzania Ports Authority (TPA)" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Tanzania Ports Authority (TPA)</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/coca-cola.png" alt="Coca-Cola" class="h-12 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Coca-Cola</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/Young_Africans_SC_(logo).png" alt="Young Africans Sports Club" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Young Africans Sports Club</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/SGA_security.png" alt="SGA Security" class="h-12 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">SGA Security</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/police_tanzania.png" alt="Police Tanzania" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Police Tanzania</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/muhimbili hospital.jpg" alt="Muhimbili National Hospital" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Muhimbili National Hospital</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/jmkf_logo.png" alt="Jakaya Mrisho Kikwete Foundation" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Jakaya Mrisho Kikwete Foundation</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/parliament.png" alt="Parliament of Tanzania" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Parliament of Tanzania</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/tanapa_logo.webp" alt="Tanzania National Parks Authority (TANAPA)" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Tanzania National Parks Authority (TANAPA)</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/ipp.png" alt="IPP Media" class="h-12 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">IPP Media</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/moi_logo.png" alt="Muhimbili Orthopaedic Institute - MOI" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Muhimbili Orthopaedic Institute - MOI</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/baraka_dialysis.jpg" alt="Baraka Dialysis Center" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Baraka Dialysis Center</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/clouds_media.webp" alt="Clouds Media Group" class="h-12 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Clouds Media Group</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/gifted_hearts_foundation.webp" alt="Gifted Hearts Foundation" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Gifted Hearts Foundation</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/Simba_Sports_Club.png" alt="Simba Sports Club" class="h-14 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Simba Sports Club</span></div>
+                    <div class="p-5 border-r border-b border-rule flex flex-col items-center justify-center text-center gap-3"><img src="./images/companies/wasafi_media.webp" alt="Wasafi Media" class="h-12 object-contain" loading="lazy" decoding="async"><span class="text-xs font-medium text-ink">Wasafi Media</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== EDITORIAL FOOTER ===================== -->
+    <footer class="bg-forest text-canvas border-t border-ochre/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-16 lg:py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+                <!-- Brand Block -->
+                <div class="lg:col-span-4">
+                    <img src="./images/web logo.webp" alt="Professor Jay Foundation Logo" class="h-16 w-auto object-contain" loading="lazy" decoding="async">
+                    <p class="mt-5 text-sm leading-relaxed text-canvas/75 max-w-sm" data-i18n="footer.about">
+                        A Tanzanian non-governmental organization founded in 2009 to advance Health, Edutainment, Education, and Empowerment for every citizen.
+                    </p>
+                    <div class="mt-5 font-mono-meta text-[11px] tracking-wider text-ochre" data-i18n="footer.reg">Registration No. 00NGO/00003234</div>
+                </div>
+
+                <!-- Links -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-mono-meta text-[11px] uppercase tracking-[0.18em] text-ochre mb-4" data-i18n="footer.navTitle">Navigation</h4>
+                    <ul class="space-y-2.5 text-sm text-canvas/80">
+                        <li><a href="#about" class="hover:text-ochre transition" data-i18n="nav.about">About</a></li>
+                        <li><a href="#focus" class="hover:text-ochre transition" data-i18n="nav.focus">Focus</a></li>
+                        <li><a href="#people" class="hover:text-ochre transition" data-i18n="nav.people">Leadership</a></li>
+                        <li><a href="#involved" class="hover:text-ochre transition" data-i18n="nav.involved">Get Involved</a></li>
+                        <li><a href="#partners" class="hover:text-ochre transition" data-i18n="nav.partners">Partners</a></li>
+                    </ul>
+                </div>
+
+                <!-- Programs -->
+                <div class="lg:col-span-3">
+                    <h4 class="font-mono-meta text-[11px] uppercase tracking-[0.18em] text-ochre mb-4" data-i18n="footer.programsTitle">Programs</h4>
+                    <ul class="space-y-2.5 text-sm text-canvas/80">
+                        <li><a href="#programs" class="hover:text-ochre transition">JAY ANAKUZIMIA</a></li>
+                        <li><a href="#programs" class="hover:text-ochre transition">Humanitarian Awards</a></li>
+                        <li><a href="#programs" class="hover:text-ochre transition">Indoor Health Awareness</a></li>
+                        <li><a href="#programs" class="hover:text-ochre transition">LISHE+</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="lg:col-span-3">
+                    <h4 class="font-mono-meta text-[11px] uppercase tracking-[0.18em] text-ochre mb-4" data-i18n="footer.contactTitle">Contact Us</h4>
+                    <ul class="space-y-3 text-sm text-canvas/85">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="phone" class="w-4 h-4 text-ochre shrink-0 mt-0.5"></i>
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <a href="tel:+255715130662" class="hover:text-ochre transition">+255 (0) 715 130 662</a>
+                                <button type="button" data-copy="+255715130662" data-copy-msg="toast.phoneCopied" aria-label="Copy phone number" class="text-canvas/50 hover:text-ochre cursor-pointer"><i data-lucide="copy" class="w-3.5 h-3.5"></i></button>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="mail" class="w-4 h-4 text-ochre shrink-0 mt-0.5"></i>
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <a href="mailto:info@professorjayfoundation.or.tz" class="hover:text-ochre transition break-all">info@professorjayfoundation.or.tz</a>
+                                <button type="button" data-copy="info@professorjayfoundation.or.tz" data-copy-msg="toast.emailCopied" aria-label="Copy email address" class="text-canvas/50 hover:text-ochre cursor-pointer"><i data-lucide="copy" class="w-3.5 h-3.5"></i></button>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-ochre shrink-0 mt-0.5"></i>
+                            <span data-i18n-html="footer.address">Mikocheni A, Regent Estate<br>Dar es Salaam, Tanzania</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-14 pt-6 border-t border-[#f7f4ee]/12 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-xs text-canvas/60" data-i18n="footer.rights">© 2026 Professor Jay Foundation. All rights reserved.</p>
+                <div class="lang-toggle" role="group" aria-label="Footer language switcher">
+                    <button type="button" data-lang-btn="en" aria-pressed="true" class="px-3 py-1 rounded-full text-[10px] tracking-wider uppercase cursor-pointer">English</button>
+                    <button type="button" data-lang-btn="sw" aria-pressed="false" class="px-3 py-1 rounded-full text-[10px] tracking-wider uppercase cursor-pointer">Kiswahili</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== FULL-SCREEN LIGHTBOX MODAL ===================== -->
+    <div id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" class="lightbox-backdrop fixed inset-0 z-[60] bg-[#0b1815]/95 backdrop-blur-sm flex flex-col justify-between p-4 sm:p-6">
+        <div class="flex items-center justify-between text-canvas">
+            <div>
+                <p id="lightbox-title" class="font-serif-display text-xl"></p>
+                <p id="lightbox-counter" class="font-mono-meta text-xs text-ochre"></p>
+            </div>
+            <button id="lightbox-close" type="button" aria-label="Close lightbox" class="w-10 h-10 inline-flex items-center justify-center rounded-sm border border-[#f7f4ee]/20 hover:bg-ochre hover:text-forest transition cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+        <div id="lightbox-stage" class="flex-1 flex items-center justify-center relative my-4 min-h-0">
+            <button id="lightbox-prev" type="button" aria-label="Previous photo" class="absolute left-0 sm:left-3 z-10 w-11 h-11 inline-flex items-center justify-center rounded-sm bg-forest/85 border border-[#f7f4ee]/20 text-canvas hover:bg-ochre hover:text-forest transition cursor-pointer">
+                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <img id="lightbox-img" src="" alt="" class="max-h-full max-w-full object-contain rounded-sm shadow-2xl" loading="lazy" decoding="async">
+            <button id="lightbox-next" type="button" aria-label="Next photo" class="absolute right-0 sm:right-3 z-10 w-11 h-11 inline-flex items-center justify-center rounded-sm bg-forest/85 border border-[#f7f4ee]/20 text-canvas hover:bg-ochre hover:text-forest transition cursor-pointer">
+                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+        </div>
+        <div class="text-center font-mono-meta text-[11px] text-canvas/50">← → · ESC</div>
+    </div>
+
+    <!-- ===================== GET INVOLVED INQUIRY MODAL ===================== -->
+    <div id="inquiry-modal" aria-hidden="true" role="dialog" aria-modal="true" class="lightbox-backdrop fixed inset-0 z-[60] bg-forest/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-paper text-ink w-full max-w-lg rounded-sm border border-rule shadow-2xl overflow-hidden">
+            <div class="px-6 py-5 bg-forest text-canvas flex items-start justify-between gap-4">
+                <div>
+                    <p class="font-mono-meta text-[10px] tracking-[0.2em] text-ochre uppercase" data-i18n="modal.eyebrow">CONNECT WITH US</p>
+                    <h3 class="mt-1 font-serif-display text-2xl" data-i18n="modal.title">Get Involved</h3>
+                </div>
+                <button id="inquiry-close" type="button" data-i18n-aria="modal.close" aria-label="Close dialog" class="w-9 h-9 inline-flex items-center justify-center rounded-sm border border-[#f7f4ee]/20 hover:bg-ochre hover:text-forest transition cursor-pointer">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <form id="inquiry-form" class="p-6 space-y-4">
+                <p class="text-sm text-muted leading-relaxed" data-i18n="modal.desc">Send us a short introduction and we will open your email client ready to send—or copy our contact details directly.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="inquiry-name" class="block font-mono-meta text-[10px] uppercase tracking-wider text-muted mb-1.5" data-i18n="modal.nameLabel">Full Name</label>
+                        <input id="inquiry-name" type="text" required data-i18n-placeholder="modal.namePlaceholder" placeholder="e.g. Amina Hassan" class="w-full px-3.5 py-2.5 bg-canvas border border-rule rounded-sm text-sm focus:border-forest outline-none">
+                    </div>
+                    <div>
+                        <label for="inquiry-email" class="block font-mono-meta text-[10px] uppercase tracking-wider text-muted mb-1.5" data-i18n="modal.emailLabel">Email Address</label>
+                        <input id="inquiry-email" type="email" required data-i18n-placeholder="modal.emailPlaceholder" placeholder="you@example.com" class="w-full px-3.5 py-2.5 bg-canvas border border-rule rounded-sm text-sm focus:border-forest outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label for="inquiry-topic" class="block font-mono-meta text-[10px] uppercase tracking-wider text-muted mb-1.5" data-i18n="modal.topicLabel">Pathway</label>
+                    <select id="inquiry-topic" class="w-full px-3.5 py-2.5 bg-canvas border border-rule rounded-sm text-sm focus:border-forest outline-none">
+                        <option value="Internship" data-i18n="involved.in1.title">Internship</option>
+                        <option value="Consultation" data-i18n="involved.in2.title">Consultation</option>
+                        <option value="Volunteer" data-i18n="involved.in3.title">Volunteer</option>
+                        <option value="Collaboration" data-i18n="involved.in4.title">Collaboration</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="inquiry-message" class="block font-mono-meta text-[10px] uppercase tracking-wider text-muted mb-1.5" data-i18n="modal.msgLabel">Message</label>
+                    <textarea id="inquiry-message" rows="3" required data-i18n-placeholder="modal.msgPlaceholder" placeholder="Tell us how you would like to participate or partner with Professor Jay Foundation..." class="w-full px-3.5 py-2.5 bg-canvas border border-rule rounded-sm text-sm focus:border-forest outline-none resize-none"></textarea>
+                </div>
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 bg-forest hover:bg-tealBrand text-canvas font-semibold text-sm py-3 rounded-sm transition cursor-pointer">
+                        <i data-lucide="send" class="w-4 h-4 text-ochre"></i>
+                        <span data-i18n="modal.submit">Send Inquiry via Email</span>
+                    </button>
+                    <button type="button" data-copy="+255715130662" data-copy-msg="toast.phoneCopied" class="inline-flex items-center justify-center gap-2 px-4 py-3 border border-rule hover:border-forest text-forest text-xs font-mono-meta uppercase tracking-wider rounded-sm transition cursor-pointer">
+                        <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                        <span data-i18n="modal.copyPhone">Copy Phone</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" type="button" aria-label="Back to top" class="fixed bottom-6 right-5 z-50 w-11 h-11 inline-flex items-center justify-center rounded-sm bg-forest hover:bg-ochre text-canvas hover:text-forest border border-ochre/40 shadow-lg cursor-pointer">
+        <i data-lucide="arrow-up" class="w-4 h-4"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[70] bg-forest text-canvas border border-ochre/40 px-4 py-2.5 rounded-sm shadow-xl flex items-center gap-2.5 text-sm font-medium">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-ochre shrink-0"></i>
+        <span id="toast-text">Copied!</span>
+    </div>
+
+    <!-- Minified Production App Logic -->
+    <script src="./dist/app.min.js" defer></script>
+</body>
+
+</html>
